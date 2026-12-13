@@ -1,9 +1,3 @@
-# ml-ds-internship
-End-to-end Machine Learning &amp; Data Science projects covering multi-class classification, regularized regression, churn prediction (XGBoost), and NLP sentiment analysis
-# Machine Learning & Data Science Internship Portfolio
-
-A collection of end-to-end machine learning and data science pipelines built during my 4-week internship[cite: 3]. Each project focuses on clean data preprocessing, feature engineering, model evaluation, and reproducible code.
-
 ## Project Overview
 
 | Task | Project Title | Core Techniques & Models | Key Focus |
