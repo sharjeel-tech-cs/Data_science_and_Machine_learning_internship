@@ -15,5 +15,4 @@ ml-ds-internship/
 ├── Task-02-Housing-Price-Prediction/
 ├── Task-03-Customer-Churn-Prediction/
 ├── Task-04-NLP-Sentiment-Classification/
-├── requirements.txt
 └── README.md
